@@ -140,7 +140,8 @@ header h1 a:hover {
 
 nav {
   margin-bottom: .2%;
-  display: inline-flex;
+  /* On small screens, like my phone, inline-flex overflows to the right when there are too many nav items. */
+  /* display: inline-flex; */
   gap: .5rem;
 }
 
