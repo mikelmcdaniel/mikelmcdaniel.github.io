@@ -85,8 +85,13 @@
 </div>
   
 <p>This post is a high-level overview of how I wrote code generate instructions that turns an image into instructions to make string art portraits:</p>
-<img src="/assets/posts/2023-02-19-string-art-portraits/qtip-original.jpg" alt="My tiny dog, Q-Tip, sleeping on our couch." width="1024"/>
-<img src="/assets/posts/2023-02-19-string-art-portraits/qtip-finished.jpg" alt="String art of my tiny dog, Q-Tip, sleeping on our couch." width="1024"/>
+<p>Starting with the original image:</p>
+<p><img src="/assets/posts/2023-02-19-string-art-portraits/qtip-original.jpg" alt="My tiny dog, Q-Tip, sleeping on our couch." /></p>
+<p>Then cleaning up the image and manually empasizing some parts:</p>
+<p><img src="/assets/posts/2023-02-19-string-art-portraits/qtip-target.jpg" alt="My tiny dog, Q-Tip, sleeping on our couch edited to be black and white with high contrast and manual highlights." /></p>
+<p>And finally assembling:</p>
+<p><img src="/assets/posts/2023-02-19-string-art-portraits/qtip-finished-no-frame.jpg" alt="String art of my tiny dog missing an outer frame, Q-Tip, sleeping on our couch." /></p>
+<p><img src="/assets/posts/2023-02-19-string-art-portraits/qtip-finished.jpg" alt="String art of my tiny dog, Q-Tip, sleeping on our couch." /></p>
 <p>Many others have done this and taken it well beyond what I do! Here are a few representative samples:</p>
 <ul>
 <li><a href="http://artof01.com/vrellis/works/knit.html">A new way to knit (2016) by petros vrellis</a> which also features images in color</li>
@@ -134,7 +139,7 @@ Create a blurred image of what the lines look like<ul>
 <p>Unfortunately, this creates a new problem of needing to connect the lines but it's easy to address: after generating a list of lines, we can greedily try to connect the lines to each other and then connect the remaining lines by adding a few new ones.</p>
 <h2 id="using-a-mask">Using a mask</h2>
 <p>No matter what algorithm you use, there are always trade-offs. Drawing a line will usually make some part of your generated image more similar to your target image in some areas <strong>and</strong> more different in other areas. -- The only change to the algorithm is to multiply the brightness of the mask image by the difference of the generated and target image at each pixel. Another equivalent way to use the mask is to always multiply the mask brightness by the generated and target images before calculating their difference. Parts of the generated/target images where the mask image is are dark (close to zero) will not contribute much to the difference score</p>
-<img src="/assets/posts/2023-02-19-string-art-portraits/qtip-mask.png" alt="Mask of the 'important' parts of my tiny dog, Q-Tip, sleeping on our couch." width="1024"/>
+<p><img src="/assets/posts/2023-02-19-string-art-portraits/qtip-mask.png" alt="Mask of the 'important' parts of my tiny dog, Q-Tip, sleeping on our couch." /></p>
 <h2 id="optimizing">Optimizing</h2>
 <p>There are a <em>lot</em> of optimizations that make the non-greedy algorithm run faster! I only talk about a couple of them here:</p>
 <h3 id="representing-the-generated-image-as-a-matrix">Representing the generated image as a matrix</h3>
