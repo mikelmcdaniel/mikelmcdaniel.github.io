@@ -1,0 +1,223 @@
+<!doctype html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, user-scalable=no initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="Mikel Mcdaniel">
+  <meta name="generator" content="Some custom thing Mikel Mcdaniel wrote.">
+  <meta name="twitter:title" property="og:title" content="Posts">
+  <meta property="og:locale" content="en">
+  
+  <link rel="canonical" href="https://mikelmcdaniel.com/posts">
+  <meta property="og:url" content="https://mikelmcdaniel.com/posts">
+  <meta property="og:site_name" content="Mikel">
+  
+  <meta property="og:type" content="article">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"BlogPosting","headline":"Posts","mainEntityOfPage":{"@type":"WebPage","@id":"https://mikelmcdaniel.com/posts"},"url":"https://mikelmcdaniel.com/posts"}</script>
+  
+  <meta name="fediverse:creator" content="@mikelmcdaniel@infosec.exchange">
+  <link rel="icon" type="image/png" href="/assets/img/favicons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicons/favicon.svg">
+  <link rel="shortcut icon" href="/assets/img/favicons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicons/apple-touch-icon.png">
+  
+  <!-- Mermaid Diagrams -->
+  <script type="module">
+    document.querySelectorAll("code.language-mermaid").forEach((e) => {
+      e.classList.replace("language-mermaid", "mermaid");
+    });
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({
+      theme: window.matchMedia('(prefers-color-scheme: light)').matches ? 'redux-color' : 'redux-dark-color',
+    });
+  </script>
+  <!-- Source Code highlighting -->
+  <link rel="stylesheet" href="/assets/css/highlightjs_dracula.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js"></script>
+  <script>
+    // Don't messup mermaid syntax ;)
+    hljs.configure({noHighlightRe: /^mermaid|no\-highlight|commandline$/i});
+    hljs.highlightAll();
+  </script>
+  <!-- MathJax -->
+  <script>
+  MathJax = {tex: {inlineMath: {'[+]': [['$', '$']]}}};
+  </script>
+  <script defer src="/assets/cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <!-- Style -->
+  <link href="/assets/css/style.css" rel="stylesheet" />
+  <title>Posts</title>
+</head>
+<body>
+<!-- Page Header-->
+<header class="do-not-print">
+  <!-- Navigation-->
+  <h1><a href="/">Posts</a></h1>
+  <h2></h2>
+  <nav class="do-not-print">
+    <a href="/posts" class="linkpill">Posts</a>
+    <a href="/recipes" class="linkpill">Recipes</a>
+    <a href="https://github.com/mikelmcdaniel" rel="me" class="linkpill">GitHub</a>
+    <a href="https://www.linkedin.com/in/mikel-mcdaniel-14ba74164/" rel="me" class="linkpill">LinkedIn</a>
+    <a href="/resume" class="linkpill">Résumé</a>
+  </nav>
+</header>
+<section>
+  
+  
+
+<article class="post_preview">
+    <a href="/posts/regex-partitioner">
+        
+        <img class="post_preview_img" src="/assets/posts/2026-11-15-regex-partitioner/nfa-zoomed.png">
+        
+        <div class="post_preview_text">
+            <h2>Regular Expression Partitioner</h2>
+            <time>2026-11-15</time>
+            <p>Lexicographically partitioning all strings accepted by a regular expression (or NFA).</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/interest-rates">
+        
+        <img class="post_preview_img" src="/assets/posts/2026-11-12-interest-rates/ugly-credit-card.png">
+        
+        <div class="post_preview_text">
+            <h2>Monthly Interest Rates</h2>
+            <time>2026-11-12</time>
+            <p>Converting annual interest rates to monthly interest rates is done with the 12th root, not dividing by 12.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/matrices-with-max-row-col-sums">
+        
+        <img class="post_preview_img" src="/assets/posts/2026-11-05-matrices-with-max-row-col-sums/A131235_row_chart.png">
+        
+        <div class="post_preview_text">
+            <h2>Matrices with Maximum Row and Column Sums</h2>
+            <time>2026-11-05</time>
+            <p>How many NxM matrices, with 0, 1, or 2 in each cell, have no row or column with sum > K?</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/precision-in-food-labels">
+        
+        <img class="post_preview_img" src="/assets/posts/2026-11-04-precision-in-food-labels/nutrition_facts.png">
+        
+        <div class="post_preview_text">
+            <h2>Precision in Food Labels</h2>
+            <time>2026-11-04</time>
+            <p>This frozen mac and cheese I got one time is labeled as having 2.5 255 gram servings in a box of 567 grams total. Interesting.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/n-m-balancers">
+        
+        <img class="post_preview_img" src="/assets/posts/2026-11-04-n-m-balancers/heatmap2.png">
+        
+        <div class="post_preview_text">
+            <h2>N-M Balancers from 2-2 Balancers</h2>
+            <time>2026-11-04</time>
+            <p>An N-M balancer is something that has N inputs and M outputs. Whatever goes into 1 input is evenly balanced among the M outputs. What's the minimum number of 2-2 balancers needed to make an N-M balancer?</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/split-ring-computation">
+        
+        <div class="post_preview_text">
+            <h2>Split Computation on Rings</h2>
+            <time>2026-09-30</time>
+            <p>Breaking apart arithmetic on non-negative integers for bogus speed and security benefits and maybe something actually practical.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/i-love-my-bf-bsides-ctf">
+        
+        <div class="post_preview_text">
+            <h2>I love my BF Challenges at BSidesSF 2026</h2>
+            <time>2026-03-22</time>
+            <p>Writing a few BrainFuck reverse engineering challenges for BSidesSF 2026 CTF.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/bf-instruction-finder">
+        
+        <img class="post_preview_img" src="/assets/posts/2025-02-10-bf-instruction-finder/multiply.bf.png">
+        
+        <div class="post_preview_text">
+            <h2>BrainFuck Instruction Finder</h2>
+            <time>2025-02-10</time>
+            <p>Converting any function to the (almost) shortest BrainFuck code possible.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/string-art-portraits">
+        
+        <img class="post_preview_img" src="/assets/posts/2023-02-19-string-art-portraits/qtip-finished.jpg">
+        
+        <div class="post_preview_text">
+            <h2>String Art Portraits</h2>
+            <time>2023-02-19</time>
+            <p>Converting images to string art with a single thread.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/middle-order-vs-merge-sort">
+        
+        <img class="post_preview_img" src="/assets/posts/2022-12-22-middle-order-vs-merge-sort/approx_ops_base_2_v7.png">
+        
+        <div class="post_preview_text">
+            <h2>Merge Order vs Merge Sort</h2>
+            <time>2022-12-22</time>
+            <p>How much faster can we join data using merge order versus a merge sort?</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/middle-order">
+        
+        <div class="post_preview_text">
+            <h2>Middle Order</h2>
+            <time>2022-11-13</time>
+            <p>Given a number, N, efficiently generate the sequence of all the numbers in [0, N) in a "middle order" where each number appears exactly once. The first number in a middle order is N / 2, rounding up or down, and the next numbers would be N / 4 and 3 * N / 4.</p>
+        </div>
+    </a>
+</article>
+
+<article class="post_preview">
+    <a href="/posts/arena-lineups-and-state-transitions">
+        
+        <div class="post_preview_text">
+            <h2>Arena Lineups and State Transitions</h2>
+            <time>2020-05-10</time>
+            <p>In a competitive 1v1 arena, how often does the best player get to play? How often does each line up happen?</p>
+        </div>
+    </a>
+</article>
+
+
+</section>
+<footer>
+  <p>© 2026 Mikel Mcdaniel. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
