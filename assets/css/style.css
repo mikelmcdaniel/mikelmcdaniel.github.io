@@ -170,6 +170,25 @@ nav .linkpill {
   background-color: var(--linkpill-highlight);
 }
 
+
+.linkicon, .linkicon:visited {
+  fill: floralwhite;
+  display: inline-block;
+  margin: 0;
+}
+
+.linkicon:hover, .linkicon:focus {
+  fill: var(--linkpill-highlight);
+}
+
+/* Font Awesome SVGs */
+.linkicon svg {
+  width: 2em;
+  height: 2em;
+  vertical-align: -0.5em;
+  overflow: visible;
+}
+
 footer {
   border-top: 4px solid var(--border-color);
   background-color: var(--header);
@@ -255,4 +274,14 @@ pre {
 img {
   max-width: 90svw;
   max-height: 90svh;
+}
+
+/* Screen reader only -- This is mostly used for things like icons that should have a description */
+.sr-only {
+  position:absolute;
+  left:-100px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden;
 }
