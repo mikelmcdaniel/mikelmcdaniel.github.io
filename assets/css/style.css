@@ -155,6 +155,7 @@ nav .linkpill {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
+  gap: .25rem;
 }
 
 
@@ -222,29 +223,39 @@ footer {
 
 
 /* Posts Index */
+.posts_index {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
 .post_preview {
   font-weight: bold;
   background-color: var(--bg-secondary);
-  color: var(--post-accent);
   border-radius: 20px;
   border-style: solid;
-  box-shadow: .2vw .2vw var(--text-primary);
   padding: 4px 8px 4px 8px;
   border-top: 1px solid var(--post-accent);
   border-left: 1px solid var(--post-accent);
-  display: inline-block;
   margin: 1rem;
-}
-
-.post_preview a {
   text-decoration: none;
+  
   color: var(--text-primary);
   /* Put the text and image preview side-by-side (or top-bottom) */
-  display: flex;
-  overflow: scroll;
-  flex-wrap: wrap;
+  display: inline-flex;
+  /* overflow: scroll; */
+  flex-direction: row;
+
+  align-items: center;
 }
-.post_preview a time {
+
+@media only screen and (orientation: portrait) {
+  .post_preview {
+    flex-direction: column;
+  }
+}
+
+.post_preview time {
   text-decoration: none;
   color: var(--text-secondary);
 }
@@ -258,6 +269,10 @@ footer {
   border-radius: 5px;
   margin: .5rem;
   flex-shrink: 0
+}
+
+.post_preview_text {
+  max-width: 30rem;
 }
 
 
