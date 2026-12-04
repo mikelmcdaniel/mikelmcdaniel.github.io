@@ -259,7 +259,7 @@ footer {
   text-decoration: none;
   color: var(--text-secondary);
 }
-.post_preview:hover, .post_preview:focus {
+.post_preview:hover, a:focus > .post_preview {
   background-color: var(--post-accent);
 }
 
@@ -273,6 +273,28 @@ footer {
 
 .post_preview_text {
   max-width: 30rem;
+}
+
+
+/* Home */
+.home {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.home_box {
+  font-weight: bold;
+  background-color: var(--bg-secondary);
+  border-radius: 20px;
+  border-style: solid;
+  padding: 4px 8px 4px 8px;
+  border-top: 1px solid var(--post-accent);
+  border-left: 1px solid var(--post-accent);
+  margin: 1rem;
+  text-decoration: none;
+  
+  color: var(--text-primary);
 }
 
 

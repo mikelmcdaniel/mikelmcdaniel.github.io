@@ -1259,3 +1259,703 @@
 [2m2026-12-02 14:33:39.641[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 74.527345ms
 [2m2026-12-02 14:39:52.017[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
 [2m2026-12-02 14:39:52.033[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 15.936385ms
+[2m2026-12-02 14:53:13.555[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-02 14:53:13.683[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun
+[2m2026-12-02 14:53:13.704[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun - recovered after 21.24757ms
+[2m2026-12-02 14:53:13.704[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 149.032438ms
+[2m2026-12-02 14:55:26.458[0m [31mERROR[0m [2mdebug[0m[2m:[0m x11 event error
+    8:                     lib/python3.14t/threading.py:1044| 
+    7:                     lib/python3.14t/threading.py:1082| 
+    6:                     lib/python3.14t/threading.py:1024| 
+    5:                           talon/linux/xclient.py:483 | # [stack splice]
+    4: lib/python3.14t/site-packages/xcffib/__init__.py:598 | 
+    3: lib/python3.14t/site-packages/xcffib/__init__.py:633 | 
+    2: lib/python3.14t/site-packages/xcffib/__init__.py:714 | 
+    1: lib/python3.14t/site-packages/xcffib/__init__.py:677 | 
+xcffib.xproto.MatchError
+[2m2026-12-02 14:55:27.961[0m [31mERROR[0m [2mdebug[0m[2m:[0m x11 event error
+    8:                     lib/python3.14t/threading.py:1044| 
+    7:                     lib/python3.14t/threading.py:1082| 
+    6:                     lib/python3.14t/threading.py:1024| 
+    5:                           talon/linux/xclient.py:483 | # [stack splice]
+    4: lib/python3.14t/site-packages/xcffib/__init__.py:598 | 
+    3: lib/python3.14t/site-packages/xcffib/__init__.py:633 | 
+    2: lib/python3.14t/site-packages/xcffib/__init__.py:714 | 
+    1: lib/python3.14t/site-packages/xcffib/__init__.py:677 | 
+xcffib.xproto.MatchError
+[2m2026-12-02 15:18:41.599[0m [33m WARN[0m [2mnoise[0m[2m:[0m ignoring stale audio stream (noise 1)
+[2m2026-12-03 13:24:28.319[0m [34mDEBUG[0m [2mselector_events[0m[2m:[0m Using selector: EpollSelector
+[2m2026-12-03 13:24:28.321[0m [32m INFO[0m [2musb[0m[2m:[0m [talon-usb] start pid=1456544
+[talon-usb] starting
+[2m2026-12-03 13:24:28.391[0m [34mDEBUG[0m [2minit[0m[2m:[0m Talon Version: 1.0.0
+[2m2026-12-03 13:24:28.455[0m [34mDEBUG[0m [2minit[0m[2m:[0m UI responsive at 0.9238s
+[2m2026-12-03 13:24:30.088[0m [34mDEBUG[0m [2minit[0m[2m:[0m Talon modules loaded at 2.5566s
+[2m2026-12-03 13:24:30.105[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/1password/1password.talon
+[2m2026-12-03 13:24:30.108[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/1password/1password_global.talon
+[2m2026-12-03 13:24:30.109[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/1password/1password_mac.py
+[2m2026-12-03 13:24:30.111[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/1password/1password_win.py
+[2m2026-12-03 13:24:30.113[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/1password/password_manager.py
+[2m2026-12-03 13:24:30.115[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/adobe/adobe_acrobat_reader_dc.py
+[2m2026-12-03 13:24:30.116[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/adobe/adobe_acrobat_reader_dc.talon
+[2m2026-12-03 13:24:30.117[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/adobe/adobe_acrobat_reader_dc_win.py
+[2m2026-12-03 13:24:30.119[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/amethyst/amethyst.talon
+[2m2026-12-03 13:24:30.122[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/anaconda/anaconda.py
+[2m2026-12-03 13:24:30.124[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/anaconda/anaconda.talon
+[2m2026-12-03 13:24:30.131[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/apple_notes/apple_notes.py
+[2m2026-12-03 13:24:30.133[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/apple_notes/apple_notes.talon
+[2m2026-12-03 13:24:30.140[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/apple_terminal/apple_terminal.py
+[2m2026-12-03 13:24:30.142[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/apple_terminal/apple_terminal.talon
+[2m2026-12-03 13:24:30.145[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/arc/arc.py
+[2m2026-12-03 13:24:30.147[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/arc/arc_mac.talon
+[2m2026-12-03 13:24:30.148[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/arc/little-arc_mac.talon
+[2m2026-12-03 13:24:30.150[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/atlassian/atlassian.talon
+[2m2026-12-03 13:24:30.151[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/atril/atril.py
+[2m2026-12-03 13:24:30.153[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/atril/atril.talon
+[2m2026-12-03 13:24:30.154[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/brave/brave.py
+[2m2026-12-03 13:24:30.155[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/brave/brave.talon
+[2m2026-12-03 13:24:30.156[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/calibre/calibre.py
+[2m2026-12-03 13:24:30.158[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/calibre/calibre_viewer.py
+[2m2026-12-03 13:24:30.159[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/calibre/calibre_viewer.talon
+[2m2026-12-03 13:24:30.160[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/chrome/chrome.py
+[2m2026-12-03 13:24:30.163[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/chrome/chrome.talon
+[2m2026-12-03 13:24:30.165[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/conemu/conemu.talon
+[2m2026-12-03 13:24:30.166[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/discord/discord.py
+[2m2026-12-03 13:24:30.170[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/discord/discord.talon
+[2m2026-12-03 13:24:30.175[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/discord/discord_mac.py
+[2m2026-12-03 13:24:30.178[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/discord/discord_win.py
+[2m2026-12-03 13:24:30.181[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/dock/dock.py
+[2m2026-12-03 13:24:30.184[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/dock/dock.talon
+[2m2026-12-03 13:24:30.185[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/dolphin/dolphin.py
+[2m2026-12-03 13:24:30.187[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/dolphin/dolphin.talon
+[2m2026-12-03 13:24:30.189[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/dunst/dunst.talon
+[2m2026-12-03 13:24:30.190[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/eclipse/eclipse.talon
+[2m2026-12-03 13:24:30.198[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/eclipse/eclipse_win.py
+[2m2026-12-03 13:24:30.203[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/edge/edge.py
+[2m2026-12-03 13:24:30.205[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/edge/edge.talon
+[2m2026-12-03 13:24:30.206[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/emacs/emacs.py
+[2m2026-12-03 13:24:30.216[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/emacs/emacs.talon
+[2m2026-12-03 13:24:30.286[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/emacs/emacs_commands.py
+[2m2026-12-03 13:24:30.290[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/evernote/mac.talon
+[2m2026-12-03 13:24:30.292[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/evince/evince.talon
+[2m2026-12-03 13:24:30.294[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/evince/evince_linux.py
+[2m2026-12-03 13:24:30.296[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/finder/finder.py
+[2m2026-12-03 13:24:30.299[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/finder/finder.talon
+[2m2026-12-03 13:24:30.303[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/firefox/firefox.py
+[2m2026-12-03 13:24:30.307[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/firefox/firefox.talon
+[2m2026-12-03 13:24:30.309[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/firefox/firefox_mac.py
+[2m2026-12-03 13:24:30.311[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/firefox/firefox_win_linux.py
+[2m2026-12-03 13:24:30.312[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/foxit_reader/foxit_reader.py
+[2m2026-12-03 13:24:30.315[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/foxit_reader/foxit_reader.talon
+[2m2026-12-03 13:24:30.316[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gdb/gdb.py
+[2m2026-12-03 13:24:30.320[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gdb/gdb_active.talon
+[2m2026-12-03 13:24:30.336[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gdb/gdb_global.talon
+[2m2026-12-03 13:24:30.337[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/git/git.py
+[2m2026-12-03 13:24:30.339[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/git/git.talon
+[2m2026-12-03 13:24:30.345[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/git/git_add_patch.talon
+[2m2026-12-03 13:24:30.347[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/git/git_argument.talon-list
+[2m2026-12-03 13:24:30.348[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/git/git_command.talon-list
+[2m2026-12-03 13:24:30.349[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/github/github_web.talon
+[2m2026-12-03 13:24:30.361[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gitlab/gitlab.talon
+[2m2026-12-03 13:24:30.375[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gnome_terminal/gnome_terminal.py
+[2m2026-12-03 13:24:30.378[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/gnome_terminal/gnome_terminal.talon
+[2m2026-12-03 13:24:30.379[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/guake/guake_linux.py
+[2m2026-12-03 13:24:30.381[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/i3wm/i3wm.py
+[2m2026-12-03 13:24:30.386[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/i3wm/i3wm.talon
+[2m2026-12-03 13:24:30.405[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/i3wm/i3wm_resize_dir.talon-list
+[2m2026-12-03 13:24:30.405[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/iterm/iterm.py
+[2m2026-12-03 13:24:30.408[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/iterm/iterm.talon
+[2m2026-12-03 13:24:30.408[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/jetbrains/jetbrains.py
+[2m2026-12-03 13:24:30.582[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/jetbrains/jetbrains.talon
+[2m2026-12-03 13:24:30.639[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kde_konsole/kde_konsole.py
+[2m2026-12-03 13:24:30.643[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kde_konsole/kde_konsole.talon
+[2m2026-12-03 13:24:30.644[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/keepassx/keepassx_linux.talon
+[2m2026-12-03 13:24:30.649[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kindle/kindle.py
+[2m2026-12-03 13:24:30.650[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kindle/kindle.talon
+[2m2026-12-03 13:24:30.651[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kindle/kindle_win.py
+[2m2026-12-03 13:24:30.653[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kubectl/kubectl.py
+[2m2026-12-03 13:24:30.655[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/kubectl/kubectl.talon
+[2m2026-12-03 13:24:30.667[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/meld/meld.py
+[2m2026-12-03 13:24:30.670[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/meld/meld.talon
+[2m2026-12-03 13:24:30.671[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/mintty/mintty_win.py
+[2m2026-12-03 13:24:30.674[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/nautilus/nautilus.py
+[2m2026-12-03 13:24:30.677[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/nautilus/nautilus.talon
+[2m2026-12-03 13:24:30.678[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/nitro_reader/nitro_reader_5.py
+[2m2026-12-03 13:24:30.680[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/nitro_reader/nitro_reader_5.talon
+[2m2026-12-03 13:24:30.681[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/notepad++/notepad++_win.py
+[2m2026-12-03 13:24:30.685[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/notepad/notepad.py
+[2m2026-12-03 13:24:30.687[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/notepad/notepad.talon
+[2m2026-12-03 13:24:30.688[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/obsidian/obsidian.py
+[2m2026-12-03 13:24:30.696[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/obsidian/obsidian.talon
+[2m2026-12-03 13:24:30.714[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/okular/okular.py
+[2m2026-12-03 13:24:30.716[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/okular/okular.talon
+[2m2026-12-03 13:24:30.717[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/opera/opera.py
+[2m2026-12-03 13:24:30.719[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/opera/opera.talon
+[2m2026-12-03 13:24:30.719[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/opera/opera_mac.py
+[2m2026-12-03 13:24:30.722[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/opera/opera_win_linux.py
+[2m2026-12-03 13:24:30.725[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/orion/orion.py
+[2m2026-12-03 13:24:30.727[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/orion/orion.talon
+[2m2026-12-03 13:24:30.728[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/outlook/outlook_web.talon
+[2m2026-12-03 13:24:30.741[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/outlook/outlook_win.talon
+[2m2026-12-03 13:24:30.744[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/positron/positron.talon
+[2m2026-12-03 13:24:30.748[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/positron/positron_mac.py
+[2m2026-12-03 13:24:30.749[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/positron/positron_vscode_qmd.talon
+[2m2026-12-03 13:24:30.754[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/powershell/powershell_win.py
+[2m2026-12-03 13:24:30.756[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/powershell/powershell_win.talon
+[2m2026-12-03 13:24:30.757[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/protonmail/protonmail.talon
+[2m2026-12-03 13:24:30.769[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/rstudio/rstudio_mac.talon
+[2m2026-12-03 13:24:30.792[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/safari/safari.py
+[2m2026-12-03 13:24:30.795[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/safari/safari.talon
+[2m2026-12-03 13:24:30.795[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/signal/signal_linux.talon
+[2m2026-12-03 13:24:30.805[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/slack/slack.py
+[2m2026-12-03 13:24:30.811[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/slack/slack.talon
+[2m2026-12-03 13:24:30.826[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/slack/slack_mac.py
+[2m2026-12-03 13:24:30.830[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/slack/slack_win.py
+[2m2026-12-03 13:24:30.834[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/stata/stata.py
+[2m2026-12-03 13:24:30.836[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/stata/stata_do_file_editor.talon
+[2m2026-12-03 13:24:30.838[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/sumatrapdf/sumatrapdf.py
+[2m2026-12-03 13:24:30.841[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/sumatrapdf/sumatrapdf.talon
+[2m2026-12-03 13:24:30.842[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/talon/talon_debug_window/talon_debug_window.py
+[2m2026-12-03 13:24:30.843[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/talon/talon_debug_window/talon_debug_window.talon
+[2m2026-12-03 13:24:30.846[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/talon/talon_repl/talon_repl.py
+[2m2026-12-03 13:24:30.848[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/talon/talon_repl/talon_repl.talon
+[2m2026-12-03 13:24:30.853[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/taskwarrior/taskwarrior_linux.talon
+[2m2026-12-03 13:24:30.858[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/teams/teams.py
+[2m2026-12-03 13:24:30.860[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/teams/teams.talon
+[2m2026-12-03 13:24:30.873[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/teams/teams_linux.py
+[2m2026-12-03 13:24:30.875[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/teams/teams_mac.talon
+[2m2026-12-03 13:24:30.890[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/terminator/terminator_linux.py
+[2m2026-12-03 13:24:30.894[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/termite/termite.talon
+[2m2026-12-03 13:24:30.897[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/terraform/terraform.py
+[2m2026-12-03 13:24:30.898[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/terraform/terraform.talon
+[2m2026-12-03 13:24:30.902[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird.py
+[2m2026-12-03 13:24:30.905[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird.talon
+[2m2026-12-03 13:24:30.908[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_calendar.talon
+[2m2026-12-03 13:24:30.911[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_composer.talon
+[2m2026-12-03 13:24:30.914[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_contacts.talon
+[2m2026-12-03 13:24:30.917[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_inbox.talon
+[2m2026-12-03 13:24:30.925[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_linux.py
+[2m2026-12-03 13:24:30.927[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_mac.py
+[2m2026-12-03 13:24:30.929[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_tasks.talon
+[2m2026-12-03 13:24:30.932[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/thunderbird/thunderbird_win.py
+[2m2026-12-03 13:24:30.934[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/tmux/tmux.py
+[2m2026-12-03 13:24:30.939[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/tmux/tmux.talon
+[2m2026-12-03 13:24:30.944[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/twitter/twitter.talon
+[2m2026-12-03 13:24:30.952[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/visualstudio/visual_studio.py
+[2m2026-12-03 13:24:30.958[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/visualstudio/visual_studio.talon
+[2m2026-12-03 13:24:30.970[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/visualstudio/visual_studio_win.py
+[2m2026-12-03 13:24:30.973[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vivaldi/vivaldi.py
+[2m2026-12-03 13:24:30.977[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vivaldi/vivaldi.talon
+[2m2026-12-03 13:24:30.979[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vivaldi/vivaldi_mac.py
+[2m2026-12-03 13:24:30.981[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vscode/vscode.py
+[2m2026-12-03 13:24:30.991[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vscode/vscode.talon
+[2m2026-12-03 13:24:31.042[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vscode/vscode_command_client.py
+[2m2026-12-03 13:24:31.055[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vscode/vscode_language_mode.py
+[2m2026-12-03 13:24:31.056[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/vscode/vscode_terminal.talon
+[2m2026-12-03 13:24:31.057[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/warp/warp.talon
+[2m2026-12-03 13:24:31.058[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/warp/warp_mac.py
+[2m2026-12-03 13:24:31.061[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/warp/warp_win_linux.py
+[2m2026-12-03 13:24:31.062[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windbg/windbg.py
+[2m2026-12-03 13:24:31.068[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windbg/windbg.talon
+[2m2026-12-03 13:24:31.074[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windows_command_processor/command_processor_win.py
+[2m2026-12-03 13:24:31.077[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windows_explorer/windows_explorer.py
+[2m2026-12-03 13:24:31.081[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windows_explorer/windows_explorer.talon
+[2m2026-12-03 13:24:31.082[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windows_terminal/windows_terminal.py
+[2m2026-12-03 13:24:31.085[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/windows_terminal/windows_terminal.talon
+[2m2026-12-03 13:24:31.088[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/wsl/wsl.py
+[2m2026-12-03 13:24:31.095[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/wsl/wsl.talon
+[2m2026-12-03 13:24:31.097[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/xfce4_terminal/xfce4_terminal.py
+[2m2026-12-03 13:24:31.100[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/apps/xfce4_terminal/xfce4_terminal.talon
+[2m2026-12-03 13:24:31.101[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/abbreviate/abbreviate.py
+[2m2026-12-03 13:24:31.109[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/app_running.py
+[2m2026-12-03 13:24:31.110[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/app_switcher/app_switcher.py
+[2m2026-12-03 13:24:31.121[0m [33m WARN[0m [2m_py_warnings[0m[2m:[0m app/resources/init.py:568: DeprecationWarning: talon.imgui is deprecated. Use talon.egui instead.
+
+[2m2026-12-03 13:24:31.127[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/application_matches.py
+[2m2026-12-03 13:24:31.131[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/command_client/command_client.py
+[2m2026-12-03 13:24:31.132[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/command_client/command_client_tag.py
+[2m2026-12-03 13:24:31.134[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/command_client/rpc_client/get_communication_dir_path.py
+[2m2026-12-03 13:24:31.134[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/command_client/rpc_client/read_json_with_timeout.py
+[2m2026-12-03 13:24:31.136[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/command_client/rpc_client/robust_unlink.py
+[2m2026-12-03 13:24:31.138[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/command_client/rpc_client/rpc_client.py
+[2m2026-12-03 13:24:31.144[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/command_client/rpc_client/types.py
+[2m2026-12-03 13:24:31.145[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/command_client/rpc_client/write_request.py
+[2m2026-12-03 13:24:31.145[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/contacts/contacts.py
+[2m2026-12-03 13:24:31.157[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/create_spoken_forms.py
+[2m2026-12-03 13:24:31.183[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/delayed_speech_off.py
+[2m2026-12-03 13:24:31.187[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/deprecations.py
+[2m2026-12-03 13:24:31.193[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/described_functions.py
+[2m2026-12-03 13:24:31.195[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/dragon_engine.py
+[2m2026-12-03 13:24:31.198[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/delimiter_pair.py
+[2m2026-12-03 13:24:31.201[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/delimiter_pair.talon-list
+[2m2026-12-03 13:24:31.202[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit.py
+[2m2026-12-03 13:24:31.209[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit.talon
+[2m2026-12-03 13:24:31.219[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_command.py
+[2m2026-12-03 13:24:31.236[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/edit/edit_command_actions.py
+[2m2026-12-03 13:24:31.236[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_command_actions.talon-list
+[2m2026-12-03 13:24:31.237[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/edit/edit_command_modifiers.py
+[2m2026-12-03 13:24:31.237[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_command_modifiers.talon-list
+[2m2026-12-03 13:24:31.238[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_command_modifiers_repeatable.talon-list
+[2m2026-12-03 13:24:31.239[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_linux.py
+[2m2026-12-03 13:24:31.244[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_mac.py
+[2m2026-12-03 13:24:31.248[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_navigation_steps.py
+[2m2026-12-03 13:24:31.253[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_paragraph.py
+[2m2026-12-03 13:24:31.257[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/edit_win.py
+[2m2026-12-03 13:24:31.261[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit/insert_between.py
+[2m2026-12-03 13:24:31.263[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit_text_file/edit_text_file.py
+[2m2026-12-03 13:24:31.266[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit_text_file/edit_text_file.talon
+[2m2026-12-03 13:24:31.267[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/edit_text_file/edit_text_file_list.talon-list
+[2m2026-12-03 13:24:31.268[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/file_extension/file_extension.py
+[2m2026-12-03 13:24:31.270[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/file_extension/file_extension.talon
+[2m2026-12-03 13:24:31.271[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/formatters/code_formatter.talon-list
+[2m2026-12-03 13:24:31.272[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/formatters/formatters.py
+[2m2026-12-03 13:24:31.285[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/formatters/prose_formatter.talon-list
+[2m2026-12-03 13:24:31.285[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/formatters/reformatter.talon-list
+[2m2026-12-03 13:24:31.286[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/formatters/word_formatter.talon-list
+[2m2026-12-03 13:24:31.287[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help.py
+[2m2026-12-03 13:24:31.305[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help.talon
+[2m2026-12-03 13:24:31.317[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help_dictation.talon
+[2m2026-12-03 13:24:31.318[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help_open.talon
+[2m2026-12-03 13:24:31.321[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help_scope.py
+[2m2026-12-03 13:24:31.324[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/help/help_scope_open.talon
+[2m2026-12-03 13:24:31.325[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/homophones/homophones.py
+[2m2026-12-03 13:24:31.335[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/homophones/homophones.talon
+[2m2026-12-03 13:24:31.339[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/homophones/homophones_open.talon
+[2m2026-12-03 13:24:31.340[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/arrow_key.talon-list
+[2m2026-12-03 13:24:31.341[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/function_key.talon-list
+[2m2026-12-03 13:24:31.342[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/keypad_key.talon-list
+[2m2026-12-03 13:24:31.343[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/keys.py
+[2m2026-12-03 13:24:31.350[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/keys.talon
+[2m2026-12-03 13:24:31.355[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/letter.talon-list
+[2m2026-12-03 13:24:31.355[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/mac/modifier_key.talon-list
+[2m2026-12-03 13:24:31.356[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/mac/special_key.talon-list
+[2m2026-12-03 13:24:31.357[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/number_key.talon-list
+[2m2026-12-03 13:24:31.358[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/keys/symbols.py
+[2m2026-12-03 13:24:31.358[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/win/modifier_key.talon-list
+[2m2026-12-03 13:24:31.358[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/keys/win/special_key.talon-list
+[2m2026-12-03 13:24:31.359[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/menu_choose/menu_choose.py
+[2m2026-12-03 13:24:31.361[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/menu_choose/menu_choose.talon
+[2m2026-12-03 13:24:31.363[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/code_languages.py
+[2m2026-12-03 13:24:31.365[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/command_and_dictation_mode.talon
+[2m2026-12-03 13:24:31.366[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/deep_sleep.py
+[2m2026-12-03 13:24:31.368[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/dictation_mode.talon
+[2m2026-12-03 13:24:31.380[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/dragon_mode.talon
+[2m2026-12-03 13:24:31.381[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/initial_mode.py
+[2m2026-12-03 13:24:31.383[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/language_modes.py
+[2m2026-12-03 13:24:31.386[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/language_modes.talon
+[2m2026-12-03 13:24:31.388[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/modes.py
+[2m2026-12-03 13:24:31.392[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/modes_not_dragon.talon
+[2m2026-12-03 13:24:31.394[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode.talon
+[2m2026-12-03 13:24:31.395[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_deep.talon
+[2m2026-12-03 13:24:31.396[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_dragon.talon
+[2m2026-12-03 13:24:31.398[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_not_dragon.talon
+[2m2026-12-03 13:24:31.400[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_pop_twice_to_wake.py
+[2m2026-12-03 13:24:31.401[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_wakeup.talon
+[2m2026-12-03 13:24:31.402[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/modes/sleep_mode_wav2letter.talon
+[2m2026-12-03 13:24:31.403[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/mouse_grid/mouse_grid.py
+[2m2026-12-03 13:24:31.412[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/mouse_grid/mouse_grid_always.talon
+[2m2026-12-03 13:24:31.414[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/mouse_grid/mouse_grid_open.talon
+[2m2026-12-03 13:24:31.416[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/navigation/navigation.py
+[2m2026-12-03 13:24:31.419[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/navigation/navigation.talon
+[2m2026-12-03 13:24:31.420[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/noise.py
+[2m2026-12-03 13:24:31.426[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/numbers/numbers.py
+[2m2026-12-03 13:24:31.426[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/numbers/numbers_prefixed.talon
+[2m2026-12-03 13:24:31.427[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/numbers/numbers_unprefixed.talon
+[2m2026-12-03 13:24:31.429[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/numbers/ordinals.py
+[2m2026-12-03 13:24:31.431[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/screens/screens.py
+[2m2026-12-03 13:24:31.435[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/screens/screens.talon
+[2m2026-12-03 13:24:31.436[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/snippets/snippet_types.py
+[2m2026-12-03 13:24:31.440[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/snippets/snippets.py
+[2m2026-12-03 13:24:31.458[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/snippets/snippets.talon
+[2m2026-12-03 13:24:31.460[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/snippets/snippets_insert.py
+[2m2026-12-03 13:24:31.468[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/snippets/snippets_insert_raw_text.py
+[2m2026-12-03 13:24:31.468[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/snippets/snippets_parser.py
+[2m2026-12-03 13:24:31.468[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/stored_state_management/stored_state.py
+[2m2026-12-03 13:24:31.473[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/system_command.py
+[2m2026-12-03 13:24:31.474[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/system_paths-human-2013.talon-list
+[2m2026-12-03 13:24:31.475[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/system_paths.py
+[2m2026-12-03 13:24:31.477[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/tags.py
+[2m2026-12-03 13:24:31.478[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/currency.talon-list
+[2m2026-12-03 13:24:31.478[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/phrase_ender.talon-list
+[2m2026-12-03 13:24:31.479[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/phrase_history.py
+[2m2026-12-03 13:24:31.483[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/prose_modifiers.talon-list
+[2m2026-12-03 13:24:31.484[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/prose_snippets.talon-list
+[2m2026-12-03 13:24:31.485[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/text.talon
+[2m2026-12-03 13:24:31.494[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/text/text_and_dictation.py
+[2m2026-12-03 13:24:31.517[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/top_level_domain/top_level_domain.py
+[2m2026-12-03 13:24:31.519[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/top_level_domain/top_level_domain.talon
+[2m2026-12-03 13:24:31.521[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/top_level_domain/top_level_domains.talon-list
+[2m2026-12-03 13:24:31.522[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/user_settings.py
+[2m2026-12-03 13:24:31.522[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/vocabulary/edit_vocabulary.talon
+[2m2026-12-03 13:24:31.526[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/vocabulary/vocabulary.py
+[2m2026-12-03 13:24:31.532[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/vocabulary/vocabulary.talon-list
+[2m2026-12-03 13:24:31.533[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/websites_and_search_engines/search_engine.talon-list
+[2m2026-12-03 13:24:31.534[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/websites_and_search_engines/website.talon-list
+[2m2026-12-03 13:24:31.534[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/websites_and_search_engines/websites_and_search_engines.py
+[2m2026-12-03 13:24:31.537[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/websites_and_search_engines/websites_and_search_engines.talon
+[2m2026-12-03 13:24:31.539[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/tabs.py
+[2m2026-12-03 13:24:31.542[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/tabs.talon
+[2m2026-12-03 13:24:31.544[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_layout.py
+[2m2026-12-03 13:24:31.555[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_layout.talon
+[2m2026-12-03 13:24:31.556[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_management.talon
+[2m2026-12-03 13:24:31.561[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_snap.py
+[2m2026-12-03 13:24:31.569[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_snap_positions.talon-list
+[2m2026-12-03 13:24:31.570[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/window_split_positions.talon-list
+[2m2026-12-03 13:24:31.571[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/core/windows_and_tabs/windows_and_tabs.py
+[2m2026-12-03 13:24:31.571[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/windows_and_tabs_linux.py
+[2m2026-12-03 13:24:31.573[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/windows_and_tabs_mac.py
+[2m2026-12-03 13:24:31.576[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/core/windows_and_tabs/windows_and_tabs_win.py
+[2m2026-12-03 13:24:31.578[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/batch/batch.py
+[2m2026-12-03 13:24:31.579[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/batch/batch.talon
+[2m2026-12-03 13:24:31.582[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c.py
+[2m2026-12-03 13:24:31.594[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c.talon
+[2m2026-12-03 13:24:31.604[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c_pointers.talon-list
+[2m2026-12-03 13:24:31.606[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c_signed.talon-list
+[2m2026-12-03 13:24:31.606[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c_type_bit_width.talon-list
+[2m2026-12-03 13:24:31.607[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/c_types.talon-list
+[2m2026-12-03 13:24:31.608[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/code_common_function.talon-list
+[2m2026-12-03 13:24:31.609[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/code_keyword.talon-list
+[2m2026-12-03 13:24:31.610[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/code_keyword_unprefixed.talon-list
+[2m2026-12-03 13:24:31.611[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/code_libraries.talon-list
+[2m2026-12-03 13:24:31.611[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/stdint_signed.talon-list
+[2m2026-12-03 13:24:31.612[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/c/stdint_types.talon-list
+[2m2026-12-03 13:24:31.613[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/code_common_function.talon-list
+[2m2026-12-03 13:24:31.614[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/code_common_method.talon-list
+[2m2026-12-03 13:24:31.615[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/code_keyword.talon-list
+[2m2026-12-03 13:24:31.616[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/code_keyword_unprefixed.talon-list
+[2m2026-12-03 13:24:31.618[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp.py
+[2m2026-12-03 13:24:31.625[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp.talon
+[2m2026-12-03 13:24:31.630[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_namespace.talon-list
+[2m2026-12-03 13:24:31.630[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_pointers.talon-list
+[2m2026-12-03 13:24:31.631[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_standard_constant.talon-list
+[2m2026-12-03 13:24:31.632[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_standard_function.talon-list
+[2m2026-12-03 13:24:31.633[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_standard_header.talon-list
+[2m2026-12-03 13:24:31.634[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_standard_prefix.talon-list
+[2m2026-12-03 13:24:31.635[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/cpp/cpp_standard_type.talon-list
+[2m2026-12-03 13:24:31.635[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/csharp/code_common_function.talon-list
+[2m2026-12-03 13:24:31.636[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/csharp/csharp.py
+[2m2026-12-03 13:24:31.640[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/csharp/csharp.talon
+[2m2026-12-03 13:24:31.641[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/code_common_function.talon-list
+[2m2026-12-03 13:24:31.642[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/css.py
+[2m2026-12-03 13:24:31.643[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/css.talon
+[2m2026-12-03 13:24:31.650[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/css_at_rule.talon-list
+[2m2026-12-03 13:24:31.650[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/css_global_value.talon-list
+[2m2026-12-03 13:24:31.651[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/css/css_unit.talon-list
+[2m2026-12-03 13:24:31.652[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/elixir/elixir.py
+[2m2026-12-03 13:24:31.655[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/elixir/elixir.talon
+[2m2026-12-03 13:24:31.659[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/code_common_function.talon-list
+[2m2026-12-03 13:24:31.660[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/code_keyword.talon-list
+[2m2026-12-03 13:24:31.661[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/code_type.talon-list
+[2m2026-12-03 13:24:31.662[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/complex_type_bit_width.talon-list
+[2m2026-12-03 13:24:31.662[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/float_type_bit_width.talon-list
+[2m2026-12-03 13:24:31.663[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/go.py
+[2m2026-12-03 13:24:31.669[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/go/go.talon
+[2m2026-12-03 13:24:31.672[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/html/html.talon
+[2m2026-12-03 13:24:31.673[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/java/code_common_method.talon-list
+[2m2026-12-03 13:24:31.674[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/java/code_keyword.talon-list
+[2m2026-12-03 13:24:31.675[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/java/java.py
+[2m2026-12-03 13:24:31.687[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/java/java.talon
+[2m2026-12-03 13:24:31.692[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/javascript/code_common_function.talon-list
+[2m2026-12-03 13:24:31.693[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/javascript/javascript.py
+[2m2026-12-03 13:24:31.696[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/javascript/javascript.talon
+[2m2026-12-03 13:24:31.735[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/kotlin/kotlin.py
+[2m2026-12-03 13:24:31.739[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/kotlin/kotlin.talon
+[2m2026-12-03 13:24:31.740[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/code_common_function.talon-list
+[2m2026-12-03 13:24:31.741[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/code_keyword.talon-list
+[2m2026-12-03 13:24:31.742[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/code_keyword_unprefixed.talon-list
+[2m2026-12-03 13:24:31.743[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/lua.py
+[2m2026-12-03 13:24:31.747[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/lua.talon
+[2m2026-12-03 13:24:31.755[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/lua/stylua.talon
+[2m2026-12-03 13:24:31.757[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/markdown/markdown.py
+[2m2026-12-03 13:24:31.760[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/markdown/markdown.talon
+[2m2026-12-03 13:24:31.766[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/code_common_function.talon-list
+[2m2026-12-03 13:24:31.767[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/code_keyword.talon-list
+[2m2026-12-03 13:24:31.769[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/code_keyword_unprefixed.talon-list
+[2m2026-12-03 13:24:31.769[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/code_type.talon-list
+[2m2026-12-03 13:24:31.770[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/php.py
+[2m2026-12-03 13:24:31.774[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/php/php.talon
+[2m2026-12-03 13:24:31.777[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/proto/proto.py
+[2m2026-12-03 13:24:31.778[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/proto/proto.talon
+[2m2026-12-03 13:24:31.782[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/code_common_function.talon-list
+[2m2026-12-03 13:24:31.783[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/code_common_method.talon-list
+[2m2026-12-03 13:24:31.783[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/code_keyword.talon-list
+[2m2026-12-03 13:24:31.784[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/code_keyword_unprefixed.talon-list
+[2m2026-12-03 13:24:31.785[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/code_type.talon-list
+[2m2026-12-03 13:24:31.785[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/python.py
+[2m2026-12-03 13:24:31.791[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/python/python.talon
+[2m2026-12-03 13:24:31.798[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/r/code_common_function.talon-list
+[2m2026-12-03 13:24:31.800[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/r/code_keyword.talon-list
+[2m2026-12-03 13:24:31.801[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/r/r.py
+[2m2026-12-03 13:24:31.804[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/r/r.talon
+[2m2026-12-03 13:24:31.809[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/ruby/ruby.py
+[2m2026-12-03 13:24:31.811[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/ruby/ruby.talon
+[2m2026-12-03 13:24:31.815[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/rust/rust.py
+[2m2026-12-03 13:24:31.822[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/rust/rust.talon
+[2m2026-12-03 13:24:31.836[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/scala/scala.py
+[2m2026-12-03 13:24:31.842[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/scala/scala.talon
+[2m2026-12-03 13:24:31.846[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/sql/code_common_function.talon-list
+[2m2026-12-03 13:24:31.846[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/sql/sql.py
+[2m2026-12-03 13:24:31.849[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/sql/sql.talon
+[2m2026-12-03 13:24:31.854[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/stata/code_common_function.talon-list
+[2m2026-12-03 13:24:31.855[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/stata/stata.py
+[2m2026-12-03 13:24:31.857[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/stata/stata.talon
+[2m2026-12-03 13:24:31.859[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_block.py
+[2m2026-12-03 13:24:31.863[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_block.talon
+[2m2026-12-03 13:24:31.866[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_documentation.py
+[2m2026-12-03 13:24:31.868[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_documentation.talon
+[2m2026-12-03 13:24:31.869[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_line.py
+[2m2026-12-03 13:24:31.870[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/comment_line.talon
+[2m2026-12-03 13:24:31.873[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/data_bool.py
+[2m2026-12-03 13:24:31.874[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/data_bool.talon
+[2m2026-12-03 13:24:31.876[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/data_null.py
+[2m2026-12-03 13:24:31.877[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/data_null.talon
+[2m2026-12-03 13:24:31.879[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/functions.py
+[2m2026-12-03 13:24:31.892[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/functions.talon
+[2m2026-12-03 13:24:31.896[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/functions_common.py
+[2m2026-12-03 13:24:31.900[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/functions_common.talon
+[2m2026-12-03 13:24:31.902[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/functions_common_gui_active.talon
+[2m2026-12-03 13:24:31.904[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/lang/tags/generic_types.py
+[2m2026-12-03 13:24:31.904[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/imperative.py
+[2m2026-12-03 13:24:31.910[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/imperative.talon
+[2m2026-12-03 13:24:31.915[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/keywords.py
+[2m2026-12-03 13:24:31.918[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/keywords.talon
+[2m2026-12-03 13:24:31.921[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/libraries.py
+[2m2026-12-03 13:24:31.924[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/libraries.talon
+[2m2026-12-03 13:24:31.925[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/object_oriented.py
+[2m2026-12-03 13:24:31.928[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/object_oriented.talon
+[2m2026-12-03 13:24:31.930[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/lang/tags/operators.py
+[2m2026-12-03 13:24:31.930[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators.talon
+[2m2026-12-03 13:24:31.932[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_array.py
+[2m2026-12-03 13:24:31.934[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_array.talon-list
+[2m2026-12-03 13:24:31.934[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_assignment.py
+[2m2026-12-03 13:24:31.937[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_assignment.talon-list
+[2m2026-12-03 13:24:31.938[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_assignment_deprecations.talon
+[2m2026-12-03 13:24:31.944[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_bitwise.py
+[2m2026-12-03 13:24:31.946[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_bitwise.talon-list
+[2m2026-12-03 13:24:31.947[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_bitwise_deprecations.talon
+[2m2026-12-03 13:24:31.951[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_lambda.py
+[2m2026-12-03 13:24:31.952[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_lambda.talon-list
+[2m2026-12-03 13:24:31.954[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_math.py
+[2m2026-12-03 13:24:31.958[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_math.talon-list
+[2m2026-12-03 13:24:31.959[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_math_comparison.talon-list
+[2m2026-12-03 13:24:31.960[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_math_deprecations.talon
+[2m2026-12-03 13:24:31.966[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_pointer.py
+[2m2026-12-03 13:24:31.968[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/tags/operators_pointer.talon-list
+[2m2026-12-03 13:24:31.969[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon-list.talon
+[2m2026-12-03 13:24:31.970[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon.py
+[2m2026-12-03 13:24:31.974[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon.talon
+[2m2026-12-03 13:24:31.975[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon_code_common_function.talon-list
+[2m2026-12-03 13:24:31.976[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon_common.talon
+[2m2026-12-03 13:24:31.979[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon_context.talon
+[2m2026-12-03 13:24:31.983[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon_python_activator.talon
+[2m2026-12-03 13:24:31.983[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/talon/talon_with_conformer.talon
+[2m2026-12-03 13:24:31.984[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/terraform/terraform.py
+[2m2026-12-03 13:24:31.987[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/terraform/terraform.talon
+[2m2026-12-03 13:24:31.990[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/typescript/typescript.py
+[2m2026-12-03 13:24:31.992[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/typescript/typescript.talon
+[2m2026-12-03 13:24:31.994[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/vimscript/vimscript.py
+[2m2026-12-03 13:24:31.997[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/lang/vimscript/vimscript.talon
+[2m2026-12-03 13:24:32.002[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/migration_helpers/migration_helpers.py
+[2m2026-12-03 13:24:32.007[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/are_you_sure/are_you_sure.py
+[2m2026-12-03 13:24:32.011[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/are_you_sure/are_you_sure.talon
+[2m2026-12-03 13:24:32.012[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/breaking_changes_notice/breaking_changes_global.talon
+[2m2026-12-03 13:24:32.013[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/breaking_changes_notice/breaking_changes_notice_showing.talon
+[2m2026-12-03 13:24:32.015[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/breaking_changes_notice/notice.py
+[2m2026-12-03 13:24:32.018[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/cancel/cancel.py
+[2m2026-12-03 13:24:32.021[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/cancel/cancel.talon
+[2m2026-12-03 13:24:32.023[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/command_history/command_history.py
+[2m2026-12-03 13:24:32.031[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/command_history/command_history.talon
+[2m2026-12-03 13:24:32.033[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/datetimeinsert/datetimeinsert.py
+[2m2026-12-03 13:24:32.035[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/datetimeinsert/datetimeinsert.talon
+[2m2026-12-03 13:24:32.039[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/desktops/desktops.py
+[2m2026-12-03 13:24:32.042[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/desktops/desktops.talon
+[2m2026-12-03 13:24:32.046[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/desktops/desktops_linux.py
+[2m2026-12-03 13:24:32.048[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/desktops/desktops_mac.py
+[2m2026-12-03 13:24:32.050[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/desktops/desktops_win.py
+[2m2026-12-03 13:24:32.051[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/draft_editor/draft_editor.py
+[2m2026-12-03 13:24:32.055[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/draft_editor/draft_editor.talon
+[2m2026-12-03 13:24:32.057[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/draft_editor/draft_editor_open.talon
+[2m2026-12-03 13:24:32.058[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/dropdown/dropdown.talon
+[2m2026-12-03 13:24:32.060[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/eye_tracking_settings.py
+[2m2026-12-03 13:24:32.061[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad.py
+[2m2026-12-03 13:24:32.076[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad.talon
+[2m2026-12-03 13:24:32.081[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad_settings.talon
+[2m2026-12-03 13:24:32.082[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad_tester.py
+[2m2026-12-03 13:24:32.087[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad_tester.talon
+[2m2026-12-03 13:24:32.088[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/gamepad/gamepad_tester_open.talon
+[2m2026-12-03 13:24:32.093[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/listening_timeout/listening_timeout.py
+[2m2026-12-03 13:24:32.095[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/macro/macro.py
+[2m2026-12-03 13:24:32.100[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/macro/macro.talon
+[2m2026-12-03 13:24:32.104[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/media/media.py
+[2m2026-12-03 13:24:32.106[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/media/media.talon
+[2m2026-12-03 13:24:32.109[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/microphone_selection/microphone_selection.py
+[2m2026-12-03 13:24:32.115[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/microphone_selection/microphone_selection.talon
+[2m2026-12-03 13:24:32.116[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/microphone_selection/microphone_selection_open.talon
+[2m2026-12-03 13:24:32.119[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mode_indicator/mode_indicator.py
+[2m2026-12-03 13:24:32.123[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mode_indicator/mode_indicator.talon
+[2m2026-12-03 13:24:32.126[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/continuous_scrolling.talon
+[2m2026-12-03 13:24:32.128[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/continuous_scrolling_direction.talon-list
+[2m2026-12-03 13:24:32.128[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse.py
+[2m2026-12-03 13:24:32.136[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse.talon
+[2m2026-12-03 13:24:32.150[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse_click_hold.py
+[2m2026-12-03 13:24:32.151[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse_cursor.py
+[2m2026-12-03 13:24:32.153[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse_cursor.talon
+[2m2026-12-03 13:24:32.154[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/mouse/mouse_scroll.py
+[2m2026-12-03 13:24:32.168[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/new_user_message/new_user_message.py
+[2m2026-12-03 13:24:32.173[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/new_user_message/new_user_message_global.talon
+[2m2026-12-03 13:24:32.174[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/new_user_message/new_user_message_showing.talon
+[2m2026-12-03 13:24:32.176[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/paste_to_insert.py
+[2m2026-12-03 13:24:32.178[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/repeater/pop_twice_to_repeat.py
+[2m2026-12-03 13:24:32.180[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/repeater/repeater.talon
+[2m2026-12-03 13:24:32.183[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/screenshot/screenshot.py
+[2m2026-12-03 13:24:32.189[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/screenshot/screenshot.talon
+[2m2026-12-03 13:24:32.192[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/plugin/subtitles/on_phrase.py
+[2m2026-12-03 13:24:32.192[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/plugin/subtitles/subtitles.py
+[2m2026-12-03 13:24:32.192[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/subtitles/subtitles.talon
+[2m2026-12-03 13:24:32.194[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/symbols/symbols.talon
+[2m2026-12-03 13:24:32.197[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/symbols/symbols_deprecated.talon
+[2m2026-12-03 13:24:32.211[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/__init__.py
+[2m2026-12-03 13:24:32.212[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/draft_global.talon
+[2m2026-12-03 13:24:32.215[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/draft_talon_helpers.py
+[2m2026-12-03 13:24:32.247[0m [33m WARN[0m [2m_py_warnings[0m[2m:[0m app/resources/init.py:568: DeprecationWarning: talon.experimental.textarea is deprecated - use talon.egui
+
+[2m2026-12-03 13:24:32.261[0m [34mDEBUG[0m [2minit[0m[2m:[0m [ ] user/community/plugin/talon_draft_window/draft_ui.py
+[2m2026-12-03 13:24:32.261[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/draft_window.talon
+[2m2026-12-03 13:24:32.267[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/draft_window_open.talon
+[2m2026-12-03 13:24:32.268[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_draft_window/test_draft_ui.py
+[2m2026-12-03 13:24:32.269[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_helpers/create_app_context.py
+[2m2026-12-03 13:24:32.272[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_helpers/talon_helpers.py
+[2m2026-12-03 13:24:32.285[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/talon_helpers/talon_helpers.talon
+[2m2026-12-03 13:24:32.295[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/text_navigation/before_or_after.talon-list
+[2m2026-12-03 13:24:32.296[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/text_navigation/navigation_action.talon-list
+[2m2026-12-03 13:24:32.297[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/text_navigation/text_navigation.py
+[2m2026-12-03 13:24:32.304[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/text_navigation/text_navigation.talon
+[2m2026-12-03 13:24:32.310[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/plugin/then/then.talon
+[2m2026-12-03 13:24:32.310[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/settings.talon
+[2m2026-12-03 13:24:32.314[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/address/address.py
+[2m2026-12-03 13:24:32.316[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/address/address.talon
+[2m2026-12-03 13:24:32.318[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/browser/browser.py
+[2m2026-12-03 13:24:32.322[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/browser/browser.talon
+[2m2026-12-03 13:24:32.327[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/browser/browser_mac.py
+[2m2026-12-03 13:24:32.330[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/chapters/chapters.py
+[2m2026-12-03 13:24:32.332[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/chapters/chapters.talon
+[2m2026-12-03 13:24:32.334[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/command_search/command_search.py
+[2m2026-12-03 13:24:32.335[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/command_search/command_search.talon
+[2m2026-12-03 13:24:32.337[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/debugger/debugger.py
+[2m2026-12-03 13:24:32.344[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/debugger/debugger.talon
+[2m2026-12-03 13:24:32.356[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/emoji/emoji.py
+[2m2026-12-03 13:24:32.357[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/emoji/emoji.talon
+[2m2026-12-03 13:24:32.358[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/emoji/emojis.talon-list
+[2m2026-12-03 13:24:32.359[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/emoji/emoticon.talon-list
+[2m2026-12-03 13:24:32.359[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/emoji/kaomoji.talon-list
+[2m2026-12-03 13:24:32.360[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/file_manager/file_manager.py
+[2m2026-12-03 13:24:32.369[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/file_manager/file_manager.talon
+[2m2026-12-03 13:24:32.379[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/file_manager/file_manager_win.talon
+[2m2026-12-03 13:24:32.380[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/find/find.py
+[2m2026-12-03 13:24:32.381[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/find/find.talon
+[2m2026-12-03 13:24:32.384[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/find_and_replace/find_and_replace.py
+[2m2026-12-03 13:24:32.387[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/find_and_replace/find_and_replace.talon
+[2m2026-12-03 13:24:32.399[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/line_commands/line_commands.py
+[2m2026-12-03 13:24:32.403[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/line_commands/line_commands.talon
+[2m2026-12-03 13:24:32.414[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/messaging/messaging.py
+[2m2026-12-03 13:24:32.417[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/messaging/messaging.talon
+[2m2026-12-03 13:24:32.421[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/multiple_cursors/multiple_cursors.py
+[2m2026-12-03 13:24:32.423[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/multiple_cursors/multiple_cursors.talon
+[2m2026-12-03 13:24:32.425[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/pages/pages.py
+[2m2026-12-03 13:24:32.428[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/pages/pages.talon
+[2m2026-12-03 13:24:32.430[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/splits/splits.py
+[2m2026-12-03 13:24:32.434[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/splits/splits.talon
+[2m2026-12-03 13:24:32.437[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/readline.py
+[2m2026-12-03 13:24:32.440[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/readline_vi.py
+[2m2026-12-03 13:24:32.444[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/terminal.py
+[2m2026-12-03 13:24:32.448[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/terminal.talon
+[2m2026-12-03 13:24:32.452[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/unix_shell.py
+[2m2026-12-03 13:24:32.454[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/unix_utilities.py
+[2m2026-12-03 13:24:32.455[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/unix_utilities.talon
+[2m2026-12-03 13:24:32.456[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/unix_utility.talon-list
+[2m2026-12-03 13:24:32.456[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/tags/terminal/windows_shell.py
+[2m2026-12-03 13:24:32.458[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/stubs/talon/__init__.py
+[2m2026-12-03 13:24:32.461[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/stubs/talon/experimental/textarea.py
+[2m2026-12-03 13:24:32.462[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/stubs/talon/grammar.py
+[2m2026-12-03 13:24:32.463[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_code_modified_function.py
+[2m2026-12-03 13:24:32.464[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_create_spoken_forms.py
+[2m2026-12-03 13:24:32.467[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_dictation.py
+[2m2026-12-03 13:24:32.469[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_formatters.py
+[2m2026-12-03 13:24:32.471[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_snippet_body_formatting.py
+[2m2026-12-03 13:24:32.474[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_snippet_raw_insert_parsing.py
+[2m2026-12-03 13:24:32.475[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_snippet_substitution.py
+[2m2026-12-03 13:24:32.476[0m [34mDEBUG[0m [2minit[0m[2m:[0m [+] user/community/test/test_user_settings.py
+[2m2026-12-03 13:24:32.479[0m [34mDEBUG[0m [2minit[0m[2m:[0m User modules loaded at 4.9456s
+[2m2026-12-03 13:24:33.215[0m [32m INFO[0m [2mspeech_system[0m[2m:[0m (SpeechSystem) Activating speech engine: W2lEngine(Conformer D2 (2026-05-27))
+[2m2026-12-03 13:24:33.641[0m [32m INFO[0m [2mmicrophone[0m[2m:[0m Activating Microphone: "Built-in Audio Analog Stereo"
+[2m2026-12-03 13:24:33.884[0m [35mTRACE[0m [2mstdio[0m[2m:[0m linux get_apps(): skipped parsing application file  Blue Prince.desktop
+[2m2026-12-03 13:24:33.979[0m [35mTRACE[0m [2mstdio[0m[2m:[0m linux get_apps(): skipped parsing application file  vim.desktop
+[2m2026-12-03 13:24:34.834[0m [34mDEBUG[0m [2minit[0m[2m:[0m Dispatched launch events at 5.2209s, done at 7.3025s
+[2m2026-12-03 13:24:34.835[0m [33m WARN[0m [2minit[0m[2m:[0m [!] 2 warning(s) during startup
+[2m2026-12-03 13:24:34.835[0m [33m WARN[0m [2m_py_warnings[0m[2m:[0m app/resources/init.py:568: DeprecationWarning: talon.imgui is deprecated. Use talon.egui instead.
+
+[2m2026-12-03 13:24:34.835[0m [33m WARN[0m [2m_py_warnings[0m[2m:[0m app/resources/init.py:568: DeprecationWarning: talon.experimental.textarea is deprecated - use talon.egui
+
+[2m2026-12-03 13:24:34.835[0m [32m INFO[0m [2minit[0m[2m:[0m Startup warnings displayed at 7.3035s
+[2m2026-12-03 13:24:34.835[0m [34mDEBUG[0m [2minit[0m[2m:[0m free-threaded: True
+[2m2026-12-03 13:38:36.071[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 13:38:36.097[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 26.655942ms
+[2m2026-12-03 14:23:54.082[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 14:23:54.115[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 32.019978ms
+[2m2026-12-03 14:54:48.417[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 14:54:48.433[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 16.12264ms
+[2m2026-12-03 15:01:26.098[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 15:01:26.141[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 42.847627ms
+[2m2026-12-03 15:04:03.198[0m [31mERROR[0m [2mdebug[0m[2m:[0m failed to get window info (update_windows)
+   12:                     lib/python3.14t/threading.py:1044| 
+   11:                     lib/python3.14t/threading.py:1082| 
+   10:                     lib/python3.14t/threading.py:1024| 
+    9:                           talon/linux/xclient.py:489 | 
+    8:                           talon/linux/xclient.py:385 | # [stack splice]
+    7:                           talon/linux/xclient.py:255 | 
+    6:                           talon/linux/xclient.py:239 | 
+    5:                           talon/linux/xclient.py:229 | 
+    4: lib/python3.14t/site-packages/xcffib/__init__.py:341 | 
+    3: lib/python3.14t/site-packages/xcffib/__init__.py:598 | 
+    2: lib/python3.14t/site-packages/xcffib/__init__.py:686 | 
+    1: lib/python3.14t/site-packages/xcffib/__init__.py:677 | 
+xcffib.xproto.DrawableError
+[2m2026-12-03 15:06:05.705[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 15:06:05.779[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 74.495252ms
+[2m2026-12-03 15:06:37.782[0m [31mERROR[0m [2mdebug[0m[2m:[0m failed to get window info (update_windows)
+   12:                     lib/python3.14t/threading.py:1044| 
+   11:                     lib/python3.14t/threading.py:1082| 
+   10:                     lib/python3.14t/threading.py:1024| 
+    9:                           talon/linux/xclient.py:489 | 
+    8:                           talon/linux/xclient.py:385 | # [stack splice]
+    7:                           talon/linux/xclient.py:255 | 
+    6:                           talon/linux/xclient.py:239 | 
+    5:                           talon/linux/xclient.py:229 | 
+    4: lib/python3.14t/site-packages/xcffib/__init__.py:341 | 
+    3: lib/python3.14t/site-packages/xcffib/__init__.py:598 | 
+    2: lib/python3.14t/site-packages/xcffib/__init__.py:686 | 
+    1: lib/python3.14t/site-packages/xcffib/__init__.py:677 | 
+xcffib.xproto.DrawableError
+[2m2026-12-03 15:15:12.986[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 15:15:13.034[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 47.859444ms
+[2m2026-12-03 15:26:28.427[0m [31mERROR[0m [2mdebug[0m[2m:[0m failed to get window info (update_windows)
+   12:                     lib/python3.14t/threading.py:1044| 
+   11:                     lib/python3.14t/threading.py:1082| 
+   10:                     lib/python3.14t/threading.py:1024| 
+    9:                           talon/linux/xclient.py:489 | 
+    8:                           talon/linux/xclient.py:385 | # [stack splice]
+    7:                           talon/linux/xclient.py:255 | 
+    6:                           talon/linux/xclient.py:239 | 
+    5:                           talon/linux/xclient.py:229 | 
+    4: lib/python3.14t/site-packages/xcffib/__init__.py:341 | 
+    3: lib/python3.14t/site-packages/xcffib/__init__.py:598 | 
+    2: lib/python3.14t/site-packages/xcffib/__init__.py:686 | 
+    1: lib/python3.14t/site-packages/xcffib/__init__.py:677 | 
+xcffib.xproto.DrawableError
+[2m2026-12-03 15:26:47.778[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 15:26:47.825[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 47.976721ms
+[2m2026-12-03 16:03:44.850[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 16:03:44.909[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 58.694972ms
+[2m2026-12-03 16:10:19.969[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun
+[2m2026-12-03 16:10:20.076[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun
+[2m2026-12-03 16:10:20.119[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 149.318452ms
+[2m2026-12-03 16:10:20.124[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun - recovered after 47.961577ms
