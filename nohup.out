@@ -1959,3 +1959,4 @@ xcffib.xproto.DrawableError
 [2m2026-12-03 16:10:20.076[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun
 [2m2026-12-03 16:10:20.119[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon voice activity] audio ring source overrun - recovered after 149.318452ms
 [2m2026-12-03 16:10:20.124[0m [33m WARN[0m [2mtalon_rust::py::cubeb[0m[2m:[0m [talon noise 1] audio ring source overrun - recovered after 47.961577ms
+[2m2026-12-03 16:29:18.871[0m [33m WARN[0m [2mnoise[0m[2m:[0m ignoring stale audio stream (noise 1)
